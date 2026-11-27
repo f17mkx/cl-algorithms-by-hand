@@ -19,6 +19,10 @@ cd 04_earley_parser
 python3 earley.py grammar.txt lexicon.txt sentences.txt
 ```
 
+## Original exercise sheets
+
+The German exercise sheets of the course are in [assignments](assignments), one PDF per folder. They are course material by Helmut Schmid (CIS, LMU Munich) and are included so the tasks can be checked against the code. The folder READMEs summarise each task in English.
+
 ## About this repository
 
 - The Python files are exactly as I wrote them in 2021. Comments and messages are partly in German because the course was.
